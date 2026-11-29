@@ -13,12 +13,12 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   # Araçların ortak motoru
   finans_motoru:
     git:
       url: https://github.com/taktemurr-ops/finans-motoru
-      ref: 94032af55d05c9aef2ec5703914742aa6a2d271f
+      ref: 18aa6621f54e9ca589bd15702f50b33a9114125f
   # Merkezdeki araçlar (her biri kendi deposunda)
   uyg_butce_ve_harcama_takibi:
     git:
@@ -129,11 +129,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: ce302f89b16086124bb2d91c75d0b2365e851239
+      ref: 11fc5fe0da0b93c6ba5fdbfd62ab4d68a245926c
   finans_motoru:
     git:
       url: https://github.com/taktemurr-ops/finans-motoru
-      ref: 94032af55d05c9aef2ec5703914742aa6a2d271f
+      ref: 18aa6621f54e9ca589bd15702f50b33a9114125f
 
 dev_dependencies:
   flutter_test:
