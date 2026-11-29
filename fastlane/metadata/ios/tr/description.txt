@@ -1,4 +1,4 @@
-24 çevrimdışı araç: bütçe, borç, birikim ve hesaplayıcılar. Kredi sunmaz.
+Finans ve Hesaplama bütçe tutmak ve hesap yapmak için 24 çevrimdışı araç sunar: harcama, borç ve abonelik takibi, kredi ve taksit hesaplayıcıları, indirim ve KDV hesabı, kira artışı, enflasyon, gelir vergisi ve zekât. Kredi sunmaz.
 
 • Takip ve Bütçe: Bütçe ve Harcama Takibi, Borç Takibi, Abonelik Takibi, Fatura Hatırlatıcı, Birikim Hedefi, Harçlık Takibi, Net Varlık Takibi, Altın Günü Defteri, Veresiye Defteri, Mini Kasa ve Stok
 • Kredi ve Faiz: Kredi Hesaplayıcı, Faiz ve Birikim Hesaplayıcı, Taksit Hesaplayıcı, Kredi Kartı Borç Planlayıcı, Konut Kredisi Hesaplayıcı, Emeklilik Birikim Hesaplayıcı
