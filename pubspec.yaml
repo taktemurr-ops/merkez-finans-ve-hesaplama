@@ -13,109 +13,109 @@ dependencies:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9b9e4186ed9b10d1b4ffd7b7deeec5376b304b34
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   # Araçların ortak motoru
   finans_motoru:
     git:
       url: https://github.com/taktemurr-ops/finans-motoru
-      ref: a15ac191d01b116d02e2f5ac9f1a1c592b2b136f
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   # Merkezdeki araçlar (her biri kendi deposunda)
   uyg_butce_ve_harcama_takibi:
     git:
       url: https://github.com/taktemurr-ops/app-009
-      ref: 66a14eb4ea608933150d35ca7113094996d7398d
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kredi_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-kredi-hesaplayici
-      ref: 2e3e55c88a357606fcbb8005a3058e1102cad9c8
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_faiz_ve_birikim_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-faiz-ve-birikim-hesaplayici
-      ref: 5e84c622b581b3b978cfc2d18a7070fa14c2114a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_indirim_ve_kdv_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-indirim-ve-kdv-hesaplayici
-      ref: abda28d41f712a733e5b9efb630ae346fc2fb546
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_hesap_bolusme_ve_bahsis:
     git:
       url: https://github.com/taktemurr-ops/uyg-hesap-bolusme-ve-bahsis
-      ref: 13354bdf384a1cb0b583d16d06777be8532655f2
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_borc_takibi:
     git:
       url: https://github.com/taktemurr-ops/app-012
-      ref: 8d700b703a555b41d9f0bcb47e1a83e236660eca
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_abonelik_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-abonelik-takibi
-      ref: ce37a8edc66e72e5e52227bb0121d723a41fde4e
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_fatura_hatirlatici:
     git:
       url: https://github.com/taktemurr-ops/uyg-fatura-hatirlatici
-      ref: 73b8ae07de44e93a9ee0aa1f20134d668ca0d436
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_birikim_hedefi:
     git:
       url: https://github.com/taktemurr-ops/app-011
-      ref: 42ba57ddf19e157f63cba608b73a56e780e7d402
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_harclik_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-harclik-takibi
-      ref: 3d11475d17c0988260335ccc21588bd57a5e5912
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_birim_fiyat_karsilastirma:
     git:
       url: https://github.com/taktemurr-ops/uyg-birim-fiyat-karsilastirma
-      ref: 40bb26f146258fc73288d09297c840422d5ca17c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_taksit_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-taksit-hesaplayici
-      ref: f72fc5bd520166adb511e91c6012b491e9b91ea4
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kredi_karti_borc_planlayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-kredi-karti-borc-planlayici
-      ref: 1908d5ad99bab6215af1c762cc0f38a9e02b9178
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_kira_artis_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-kira-artis-hesaplayici
-      ref: 540c1629e21a7046ffb8ba9bfd0502a50963e47f
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_enflasyon_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-enflasyon-hesaplayici
-      ref: fc70bce2457b28dc48a60b7c4b667fed7e9e4de8
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_gelir_vergisi_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-gelir-vergisi-hesaplayici
-      ref: 3afff7c94a87ce275aa3d89a0a6710f1cda97e83
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_zekat_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-zekat-hesaplayici
-      ref: cd15766d50430504245120f53687636ff5b6f9f2
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_konut_kredisi_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-konut-kredisi-hesaplayici
-      ref: 94b82aee50779dc7c8967d35e5fa1b72a8c8798c
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_emeklilik_hesaplayici:
     git:
       url: https://github.com/taktemurr-ops/uyg-emeklilik-hesaplayici
-      ref: bd20eb97d20c17cb41e05d0876e37e360aac5ecd
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_net_varlik_takibi:
     git:
       url: https://github.com/taktemurr-ops/uyg-net-varlik-takibi
-      ref: a849c9b432db4d600fd2e8b277dd03578279719e
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_altin_gunu:
     git:
       url: https://github.com/taktemurr-ops/uyg-altin-gunu
-      ref: bfd63bc1b196ef444a4d814afbce643f0f31bdae
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_veresiye_defteri:
     git:
       url: https://github.com/taktemurr-ops/uyg-veresiye-defteri
-      ref: 591c37e99923500b3476e8aa2a920ce5c9d0b30a
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_sepet_enflasyonu:
     git:
       url: https://github.com/taktemurr-ops/uyg-sepet-enflasyonu
-      ref: 56bc0190c3bd322376691b920643bf82ce4f900d
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   uyg_mini_kasa_stok:
     git:
       url: https://github.com/taktemurr-ops/uyg-mini-kasa-stok
-      ref: 2b097f30b608efcecef290b887885ab458742aa5
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   flutter_localizations:
     sdk: flutter
   flutter_riverpod: ^2.6.1
@@ -129,11 +129,11 @@ dependency_overrides:
   studio_core:
     git:
       url: https://github.com/taktemurr-ops/studio-core
-      ref: 9b9e4186ed9b10d1b4ffd7b7deeec5376b304b34
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
   finans_motoru:
     git:
       url: https://github.com/taktemurr-ops/finans-motoru
-      ref: a15ac191d01b116d02e2f5ac9f1a1c592b2b136f
+      ref: afd96da45d4f377fb9da2c8c2c44922345498c00
 
 dev_dependencies:
   flutter_test:
