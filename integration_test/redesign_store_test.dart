@@ -157,9 +157,10 @@ Widget _feature({required RdDesign d, required String lang, required String titl
                               decoration: TextDecoration.none)),
                     ),
                     const SizedBox(height: 8),
+                    // Uzun tanıtım cümlesi yarıda kesilmesin: küçük yazıyla dört satıra kadar.
                     Text(tagline,
-                        maxLines: 3,
-                        style: TextStyle(color: p.sub, fontSize: 17, fontWeight: FontWeight.w600, height: 1.2, decoration: TextDecoration.none)),
+                        maxLines: tagline.length > 60 ? 4 : 3,
+                        style: TextStyle(color: p.sub, fontSize: tagline.length > 60 ? 15 : 17, fontWeight: FontWeight.w600, height: 1.2, decoration: TextDecoration.none)),
                   ]),
                 ),
               ),
